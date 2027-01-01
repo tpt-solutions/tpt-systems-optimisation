@@ -35,7 +35,7 @@ jobs:
           cp -r target/doc site/api
           cp -r docs/book site/book
           printf '%s\n' '<meta http-equiv="refresh" content="0; url=book/">' > site/index.html
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
